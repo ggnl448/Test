@@ -1,3 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Привет, мир!</h1>
+    <script src="script.js"></script>
+</body>
+</html>
 # // core/Map.js
 class WorldMap {
     constructor(canvasId) {
